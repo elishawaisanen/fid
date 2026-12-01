@@ -1,0 +1,107 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Marko+One&display=swap');
+
+body {
+  background-color: #faf2e4;
+  color: #302a24;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  line-height: 1.75;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 {
+  font-family: "Marko One", Georgia, serif;
+  color: #36452c;
+  text-align: center;
+  font-size: 32px;
+  border-bottom: 2px solid #b85c38;
+  padding-bottom: 15px;
+}
+
+h2 {
+  color: #b85c38;
+  font-size: 22px;
+}
+
+h3 {
+  color: #36452c;
+  font-size: 18px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+a {
+  color: #a34b2b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #36452c;
+  text-decoration: underline;
+}
+
+nav {
+  background-color: #36452c;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: #ffffff;
+  margin: 10px;
+}
+
+nav a:hover {
+  color: #f5d7a1;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+ul {
+  padding-left: 30px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+dt {
+  color: #36452c;
+  font-weight: bold;
+}
+
+dd {
+  margin-bottom: 20px;
+}
+
+.price {
+  color: #666666;
+  font-style: italic;
+}
+
+#info {
+  text-align: center;
+}
+
+.warning {
+  color: #a34b2b;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  border-top: 2px solid #b85c38;
+  padding-top: 20px;
+  margin-top: 30px;
+  font-size: 14px;
+}
